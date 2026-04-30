@@ -1,0 +1,64 @@
+{
+  "universal_red_flags": [
+    {
+      "id": "breathing_difficulty",
+      "en": "Difficulty breathing, rapid breathing, or blue/gray lips",
+      "ar": "صعوبة في التنفس أو تنفس سريع أو شفاه زرقاء/رمادية",
+      "always_emergency": true
+    },
+    {
+      "id": "unresponsive",
+      "en": "Unresponsive, very difficult to wake, or unusually limp",
+      "ar": "عدم الاستجابة أو صعوبة شديدة في الاستيقاظ أو ارتخاء غير طبيعي",
+      "always_emergency": true
+    },
+    {
+      "id": "seizure",
+      "en": "Seizure or convulsion",
+      "ar": "نوبة تشنج أو اختلاج",
+      "always_emergency": true
+    },
+    {
+      "id": "non_blanching_rash",
+      "en": "Rash that does not fade when pressed (non-blanching/petechiae)",
+      "ar": "طفح جلدي لا يختفي عند الضغط عليه",
+      "always_emergency": true
+    },
+    {
+      "id": "severe_dehydration",
+      "en": "Signs of severe dehydration: no wet diapers for 6+ hours, sunken fontanelle, no tears when crying",
+      "ar": "علامات الجفاف الشديد: لا حفاضات مبللة لأكثر من 6 ساعات، يافوخ غائر، لا دموع عند البكاء",
+      "always_emergency": true
+    },
+    {
+      "id": "newborn_fever",
+      "en": "Fever (38°C/100.4°F or higher) in infant under 3 months",
+      "ar": "حمى (38 درجة مئوية أو أعلى) عند رضيع أقل من 3 أشهر",
+      "always_emergency": true
+    },
+    {
+      "id": "severe_pain",
+      "en": "Severe abdominal pain or pain that causes the child to double over",
+      "ar": "ألم شديد في البطن يجعل الطفل ينحني من الألم",
+      "always_emergency": true
+    },
+    {
+      "id": "stiff_neck_fever",
+      "en": "Stiff neck combined with fever and sensitivity to light",
+      "ar": "تيبّس في الرقبة مع حمى وحساسية للضوء",
+      "always_emergency": true
+    },
+    {
+      "id": "head_injury_vomiting",
+      "en": "Vomiting after head injury or fall",
+      "ar": "تقيؤ بعد إصابة في الرأس أو سقوط",
+      "always_emergency": true
+    },
+    {
+      "id": "blood_in_stool",
+      "en": "Blood in stool or vomit (not from nosebleed)",
+      "ar": "دم في البراز أو القيء (ليس من نزيف الأنف)",
+      "always_emergency": true
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MumzCare — Pediatric Symptom Triage Assistant</title>
+  <meta name="description" content="AI-powered pediatric symptom triage assistant for Mumzworld. Helps parents assess their child's symptoms urgency in English and Arabic.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- Top Disclaimer Banner -->
+  <div class="disclaimer-banner" id="disclaimerBanner">
+    <div class="disclaimer-content">
+      <span class="disclaimer-icon">⚠️</span>
+      <span id="disclaimerText">This tool provides general guidance only. It is NOT a substitute for professional medical advice. In emergencies, call your local emergency number.</span>
+      <button class="dismiss-btn" id="dismissDisclaimer" aria-label="Dismiss">✕</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-group">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="15" stroke="url(#logoGrad)" stroke-width="2"/>
+            <path d="M16 8V24M10 14H22" stroke="url(#logoGrad)" stroke-width="2.5" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#06b6d4"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <h1 class="logo-text">MumzCare</h1>
+          <p class="logo-sub" id="logoSub">Pediatric Symptom Triage</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span id="langLabel">عربي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+    <!-- Welcome / Input Section -->
+    <section class="input-section" id="inputSection">
+      <div class="welcome-card glass-card">
+        <h2 id="welcomeTitle">How can I help your little one?</h2>
+        <p id="welcomeDesc">Describe your child's symptoms and I'll help assess the urgency. I'll let you know if you should see a doctor right away or if it's safe to manage at home.</p>
+
+        <form id="triageForm" class="triage-form" autocomplete="off">
+          <!-- Age Input -->
+          <div class="form-group">
+            <label for="childAge" id="ageLabel">Child's Age</label>
+            <div class="age-input-group">
+              <input type="number" id="ageValue" min="0" max="144" placeholder="0" required class="age-number-input">
+              <select id="ageUnit" class="age-unit-select">
+                <option value="months" id="optMonths">months</option>
+                <option value="years" id="optYears">years</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Symptoms Input -->
+          <div class="form-group">
+            <label for="symptoms" id="symptomsLabel">Describe the symptoms</label>
+            <textarea id="symptoms" rows="4" required minlength="3"
+              placeholder="e.g., My child has had a fever of 39°C for 2 days with a cough and runny nose..."></textarea>
+          </div>
+
+          <!-- Duration -->
+          <div class="form-group">
+            <label for="duration" id="durationLabel">How long has this been going on? <span class="optional">(optional)</span></label>
+            <input type="text" id="duration" placeholder="e.g., 2 days, since this morning">
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span id="submitText">Assess Symptoms</span>
+            <div class="spinner" id="spinner" style="display:none"></div>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Results Section (hidden initially) -->
+    <section class="results-section" id="resultsSection" style="display:none">
+      <!-- Severity Card -->
+      <div class="severity-card glass-card" id="severityCard">
+        <div class="severity-header">
+          <div class="severity-badge" id="severityBadge">
+            <span class="severity-icon" id="severityIcon">🔴</span>
+            <span class="severity-level" id="severityLevel">Emergency</span>
+          </div>
+          <div class="confidence-badge" id="confidenceBadge">
+            <span id="confidenceLabel">Confidence</span>: <span id="confidenceValue">85%</span>
+          </div>
+        </div>
+
+        <div class="timeframe-bar" id="timeframeBar">
+          <span class="timeframe-icon">⏰</span>
+          <span id="timeframeText">Go to the emergency room immediately</span>
+        </div>
+
+        <div class="reasoning-block">
+          <h3 id="reasoningTitle">Assessment</h3>
+          <p id="reasoningText"></p>
+        </div>
+
+        <!-- Symptoms Identified -->
+        <div class="detail-block" id="symptomsBlock">
+          <h4 id="symptomsIdTitle">Symptoms Identified</h4>
+          <ul id="symptomsList"></ul>
+        </div>
+
+        <!-- Red Flags -->
+        <div class="detail-block red-flags-block" id="redFlagsBlock" style="display:none">
+          <h4 id="redFlagsTitle">⚠️ Red Flags Detected</h4>
+          <ul id="redFlagsList"></ul>
+        </div>
+
+        <!-- Home Care -->
+        <div class="detail-block" id="homeCareBlock" style="display:none">
+          <h4 id="homeCareTitle">Home Care Advice</h4>
+          <ul id="homeCareList"></ul>
+        </div>
+
+        <!-- Warning Signs -->
+        <div class="detail-block warning-block" id="warningBlock">
+          <h4 id="warningTitle">When to Seek Help Immediately</h4>
+          <ul id="warningList"></ul>
+        </div>
+      </div>
+
+      <!-- Out of Scope Card -->
+      <div class="oos-card glass-card" id="oosCard" style="display:none">
+        <div class="oos-icon">🤔</div>
+        <h3 id="oosTitle">Outside My Expertise</h3>
+        <p id="oosReason"></p>
+        <p id="oosHelp">I can only help with children's health symptoms. Please rephrase your question about your child's health, or consult a healthcare provider.</p>
+      </div>
+
+      <!-- Product Recommendations -->
+      <div class="products-card glass-card" id="productsCard" style="display:none">
+        <h3 id="productsTitle">💊 Helpful Products from Mumzworld</h3>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+
+      <!-- Result Disclaimer -->
+      <div class="result-disclaimer" id="resultDisclaimer">
+        <p id="resultDisclaimerText"></p>
+      </div>
+
+      <!-- New Assessment Button -->
+      <button class="new-assessment-btn" id="newAssessmentBtn">
+        <span id="newAssessmentText">New Assessment</span>
+      </button>
+    </section>
+
+    <!-- Error Display -->
+    <div class="error-card glass-card" id="errorCard" style="display:none">
+      <div class="error-icon">❌</div>
+      <h3 id="errorTitle">Something went wrong</h3>
+      <p id="errorMessage"></p>
+      <button class="retry-btn" id="retryBtn">Try Again</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p id="footerText">MumzCare — Built for Mumzworld · AI-Powered Pediatric Triage · Not a Medical Device</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

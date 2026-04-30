@@ -1,0 +1,74 @@
+{
+  "products": [
+    {
+      "id": "digital_thermometer",
+      "name": { "en": "Digital Thermometer", "ar": "ميزان حرارة رقمي" },
+      "description": { "en": "Accurate temperature monitoring for infants and children", "ar": "مراقبة دقيقة لدرجة الحرارة للرضع والأطفال" },
+      "relevant_symptoms": ["fever"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "infant_paracetamol",
+      "name": { "en": "Infant Paracetamol Drops (consult doctor for dosage)", "ar": "قطرات باراسيتامول للرضع (استشر الطبيب للجرعة)" },
+      "description": { "en": "Fever and pain relief — always consult your pediatrician for correct dosage", "ar": "تخفيف الحمى والألم — استشر طبيب الأطفال دائماً للجرعة الصحيحة" },
+      "relevant_symptoms": ["fever", "ear_pain", "teething"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "oral_rehydration",
+      "name": { "en": "Oral Rehydration Solution (ORS)", "ar": "محلول الإماهة الفموية" },
+      "description": { "en": "Replaces fluids and electrolytes lost during vomiting or diarrhea", "ar": "يعوّض السوائل والأملاح المفقودة أثناء القيء أو الإسهال" },
+      "relevant_symptoms": ["vomiting", "diarrhea", "fever"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "humidifier",
+      "name": { "en": "Cool Mist Humidifier", "ar": "جهاز ترطيب بالرذاذ البارد" },
+      "description": { "en": "Helps ease congestion and cough by adding moisture to the air", "ar": "يساعد في تخفيف الاحتقان والسعال عن طريق ترطيب الهواء" },
+      "relevant_symptoms": ["cough", "congestion", "breathing_difficulty"],
+      "category": "nursery"
+    },
+    {
+      "id": "nasal_aspirator",
+      "name": { "en": "Baby Nasal Aspirator", "ar": "شفاط أنف للأطفال" },
+      "description": { "en": "Gently clears nasal congestion in infants who can't blow their nose", "ar": "ينظف احتقان الأنف بلطف للرضع الذين لا يستطيعون نفث أنوفهم" },
+      "relevant_symptoms": ["congestion", "cough"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "saline_drops",
+      "name": { "en": "Saline Nasal Drops", "ar": "قطرات أنف ملحية" },
+      "description": { "en": "Natural saline to loosen mucus and relieve congestion", "ar": "محلول ملحي طبيعي لتخفيف المخاط وتخفيف الاحتقان" },
+      "relevant_symptoms": ["congestion", "cough"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "diaper_cream",
+      "name": { "en": "Zinc Oxide Diaper Cream", "ar": "كريم حفاضات بأكسيد الزنك" },
+      "description": { "en": "Creates a protective barrier to heal and prevent diaper rash", "ar": "يخلق حاجزاً واقياً لعلاج ومنع طفح الحفاض" },
+      "relevant_symptoms": ["diaper_rash", "rash"],
+      "category": "diapering"
+    },
+    {
+      "id": "teething_toy",
+      "name": { "en": "Cooling Teething Ring", "ar": "حلقة تسنين مبردة" },
+      "description": { "en": "Refrigerate for soothing relief on sore gums", "ar": "تُبرّد في الثلاجة لتهدئة اللثة المؤلمة" },
+      "relevant_symptoms": ["teething"],
+      "category": "feeding"
+    },
+    {
+      "id": "electrolyte_popsicle",
+      "name": { "en": "Pedialyte Freezer Pops", "ar": "مثلجات بديالايت للأطفال" },
+      "description": { "en": "Fun way to keep children hydrated during illness", "ar": "طريقة ممتعة للحفاظ على ترطيب الأطفال أثناء المرض" },
+      "relevant_symptoms": ["vomiting", "diarrhea", "fever"],
+      "category": "health_essentials"
+    },
+    {
+      "id": "first_aid_kit",
+      "name": { "en": "Children's First Aid Kit", "ar": "حقيبة إسعافات أولية للأطفال" },
+      "description": { "en": "Essential supplies for minor injuries and emergencies", "ar": "مستلزمات أساسية للإصابات الطفيفة والطوارئ" },
+      "relevant_symptoms": ["head_bump", "fall", "cuts"],
+      "category": "health_essentials"
+    }
+  ]
+}

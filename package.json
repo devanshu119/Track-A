@@ -1,0 +1,28 @@
+{
+  "name": "mumzcare-pediatric-triage",
+  "version": "1.0.0",
+  "description": "A bilingual (EN/AR) pediatric symptom triage assistant for Mumzworld that knows when to defer to a doctor",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "eval": "node evals/runner.js",
+    "eval:report": "node evals/runner.js --report"
+  },
+  "keywords": [
+    "pediatric",
+    "triage",
+    "mumzworld",
+    "bilingual",
+    "health",
+    "ai"
+  ],
+  "author": "Devanshu Verma",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}

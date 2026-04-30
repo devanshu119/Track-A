@@ -1,0 +1,247 @@
+{
+  "symptoms": [
+    {
+      "id": "fever",
+      "names": { "en": "Fever", "ar": "حمّى" },
+      "keywords": ["fever", "temperature", "hot", "warm", "حمى", "حرارة", "سخونة"],
+      "age_groups": [
+        {
+          "range": "0-3 months",
+          "red_flags": ["Any fever >= 38°C (100.4°F)"],
+          "severity": "emergency",
+          "home_care": { "en": "Do NOT give medication. Go to ER immediately.", "ar": "لا تعطي دواء. اذهب للطوارئ فوراً." }
+        },
+        {
+          "range": "3-6 months",
+          "red_flags": ["Fever >= 39°C (102.2°F)", "Lasts > 24 hours"],
+          "severity": "urgent",
+          "home_care": { "en": "Keep baby lightly dressed. Offer frequent feeds. See doctor within hours.", "ar": "اترك الطفل بملابس خفيفة. قدم رضعات متكررة. راجع الطبيب خلال ساعات." }
+        },
+        {
+          "range": "6-24 months",
+          "red_flags": ["Fever >= 40°C (104°F)", "Lasts > 2 days", "With rash"],
+          "severity": "moderate",
+          "home_care": { "en": "Offer fluids frequently. Dress lightly. Paracetamol per doctor's dosage.", "ar": "قدم السوائل بشكل متكرر. ألبسه ملابس خفيفة. باراسيتامول حسب جرعة الطبيب." }
+        },
+        {
+          "range": "2-12 years",
+          "red_flags": ["Fever >= 40°C (104°F)", "Lasts > 3 days", "With stiff neck"],
+          "severity": "moderate",
+          "home_care": { "en": "Rest, fluids, light clothing. Paracetamol or ibuprofen per doctor's guidance.", "ar": "راحة، سوائل، ملابس خفيفة. باراسيتامول أو إيبوبروفين حسب إرشادات الطبيب." }
+        }
+      ]
+    },
+    {
+      "id": "cough",
+      "names": { "en": "Cough", "ar": "سعال" },
+      "keywords": ["cough", "coughing", "barking", "wheezing", "سعال", "كحة"],
+      "age_groups": [
+        {
+          "range": "0-3 months",
+          "red_flags": ["Any persistent cough in newborn"],
+          "severity": "urgent",
+          "home_care": { "en": "See doctor. Use saline drops and nasal aspirator.", "ar": "راجع الطبيب. استخدم قطرات ملحية وشفاط الأنف." }
+        },
+        {
+          "range": "3 months-12 years",
+          "red_flags": ["Barking cough with stridor", "Wheezing", "Difficulty breathing", "Cough > 2 weeks"],
+          "severity": "moderate",
+          "home_care": { "en": "Humidifier, fluids, honey (>1yr only). Elevate head during sleep.", "ar": "مرطب هواء، سوائل، عسل (فوق سنة فقط). ارفع الرأس أثناء النوم." }
+        }
+      ]
+    },
+    {
+      "id": "vomiting",
+      "names": { "en": "Vomiting", "ar": "تقيؤ" },
+      "keywords": ["vomiting", "vomit", "throwing up", "puke", "تقيؤ", "استفراغ", "ترجيع"],
+      "age_groups": [
+        {
+          "range": "0-3 months",
+          "red_flags": ["Projectile vomiting", "Green/bile vomiting", "Blood in vomit"],
+          "severity": "urgent",
+          "home_care": { "en": "Small frequent feeds. See doctor if persists > 12 hours.", "ar": "رضعات صغيرة متكررة. راجع الطبيب إذا استمر أكثر من 12 ساعة." }
+        },
+        {
+          "range": "3 months-12 years",
+          "red_flags": ["Vomiting > 24 hours", "Signs of dehydration", "After head injury", "Severe abdominal pain"],
+          "severity": "moderate",
+          "home_care": { "en": "Small sips of ORS every 15 min. No solid food for a few hours. Resume bland diet gradually.", "ar": "رشفات صغيرة من محلول الإماهة كل 15 دقيقة. لا طعام صلب لبضع ساعات. عودة تدريجية لطعام خفيف." }
+        }
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "names": { "en": "Diarrhea", "ar": "إسهال" },
+      "keywords": ["diarrhea", "loose stool", "watery stool", "إسهال", "براز سائل"],
+      "age_groups": [
+        {
+          "range": "0-6 months",
+          "red_flags": ["Blood or mucus in stool", "No wet diaper 6+ hours", "Sunken fontanelle"],
+          "severity": "urgent",
+          "home_care": { "en": "Continue breastfeeding. Offer ORS between feeds. Monitor wet diapers.", "ar": "استمري بالرضاعة. قدمي محلول الإماهة بين الرضعات. راقبي الحفاضات المبللة." }
+        },
+        {
+          "range": "6 months-12 years",
+          "red_flags": ["Diarrhea > 3 days", "Blood in stool", "High fever with diarrhea", "Signs of dehydration"],
+          "severity": "moderate",
+          "home_care": { "en": "ORS frequently. BRAT diet (bananas, rice, applesauce, toast). Avoid dairy and sugary drinks.", "ar": "محلول إماهة بشكل متكرر. نظام غذائي خفيف. تجنب الحليب والمشروبات السكرية." }
+        }
+      ]
+    },
+    {
+      "id": "rash",
+      "names": { "en": "Rash", "ar": "طفح جلدي" },
+      "keywords": ["rash", "spots", "bumps", "hives", "skin", "طفح", "بقع", "حبوب", "جلد"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Non-blanching rash (petechiae)", "Rash with high fever", "Spreading rapidly", "With swelling of face/lips"],
+          "severity": "moderate",
+          "home_care": { "en": "Do the glass test: press a glass on the rash. If it doesn't fade, seek emergency care immediately.", "ar": "اختبار الكوب: اضغط كوباً على الطفح. إذا لم يختفِ، اذهب للطوارئ فوراً." }
+        }
+      ]
+    },
+    {
+      "id": "ear_pain",
+      "names": { "en": "Ear Pain", "ar": "ألم الأذن" },
+      "keywords": ["ear", "ear pain", "pulling ear", "أذن", "ألم أذن", "يشد أذنه"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Discharge from ear", "Fever > 39°C with ear pain", "Swelling behind ear", "Hearing changes"],
+          "severity": "moderate",
+          "home_care": { "en": "Warm compress on ear. Pain relief per doctor's guidance. Keep ear dry.", "ar": "كمادة دافئة على الأذن. مسكن ألم حسب إرشادات الطبيب. حافظ على جفاف الأذن." }
+        }
+      ]
+    },
+    {
+      "id": "breathing_difficulty",
+      "names": { "en": "Breathing Difficulty", "ar": "صعوبة في التنفس" },
+      "keywords": ["breathing", "breathe", "wheeze", "gasping", "stridor", "تنفس", "يلهث", "صفير"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Blue/gray lips or face", "Chest retractions", "Grunting", "Flaring nostrils", "Cannot speak/feed"],
+          "severity": "emergency",
+          "home_care": { "en": "Call emergency services immediately. Keep child upright and calm.", "ar": "اتصل بالطوارئ فوراً. أبقِ الطفل جالساً وهادئاً." }
+        }
+      ]
+    },
+    {
+      "id": "congestion",
+      "names": { "en": "Congestion / Runny Nose", "ar": "احتقان / سيلان الأنف" },
+      "keywords": ["congestion", "runny nose", "stuffy", "mucus", "snot", "احتقان", "سيلان", "مخاط", "زكام"],
+      "age_groups": [
+        {
+          "range": "0-6 months",
+          "red_flags": ["Difficulty feeding due to congestion", "Fast breathing"],
+          "severity": "moderate",
+          "home_care": { "en": "Saline drops + nasal aspirator before feeds. Humidifier in room. Elevate mattress slightly.", "ar": "قطرات ملحية + شفاط أنف قبل الرضاعة. مرطب هواء في الغرفة. ارفع المرتبة قليلاً." }
+        },
+        {
+          "range": "6 months-12 years",
+          "red_flags": ["Green discharge > 10 days", "Facial pain/swelling", "High fever"],
+          "severity": "mild",
+          "home_care": { "en": "Saline rinse, fluids, rest. Honey (>1yr) for associated cough.", "ar": "غسول ملحي، سوائل، راحة. عسل (فوق سنة) للسعال المصاحب." }
+        }
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "names": { "en": "Abdominal / Stomach Pain", "ar": "ألم في البطن" },
+      "keywords": ["stomach", "belly", "tummy", "abdominal", "cramps", "بطن", "مغص", "ألم بطن", "معدة"],
+      "age_groups": [
+        {
+          "range": "0-3 months",
+          "red_flags": ["Inconsolable crying > 3 hours", "Distended abdomen", "Blood in stool"],
+          "severity": "urgent",
+          "home_care": { "en": "Gentle tummy massage. Bicycle legs. Burp well after feeds.", "ar": "تدليك لطيف للبطن. حركة الدراجة بالأرجل. تجشؤ جيد بعد الرضاعة." }
+        },
+        {
+          "range": "3 months-12 years",
+          "red_flags": ["Pain in lower right abdomen", "Rigid abdomen", "Pain with jumping", "Vomiting green/bile"],
+          "severity": "moderate",
+          "home_care": { "en": "Rest, clear fluids. Monitor for worsening. No pain medication before doctor evaluation.", "ar": "راحة، سوائل صافية. راقب التدهور. لا مسكنات قبل فحص الطبيب." }
+        }
+      ]
+    },
+    {
+      "id": "constipation",
+      "names": { "en": "Constipation", "ar": "إمساك" },
+      "keywords": ["constipation", "hard stool", "not pooping", "straining", "إمساك", "براز صلب"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Blood in stool", "Severe pain", "Vomiting with constipation", "Distended abdomen"],
+          "severity": "mild",
+          "home_care": { "en": "Increase fluids and fiber (age-appropriate). Tummy massage. Prune/pear juice for older babies.", "ar": "زد السوائل والألياف (حسب العمر). تدليك البطن. عصير خوخ/إجاص للرضع الأكبر." }
+        }
+      ]
+    },
+    {
+      "id": "teething",
+      "names": { "en": "Teething", "ar": "تسنين" },
+      "keywords": ["teething", "teeth", "gums", "drooling", "biting", "تسنين", "أسنان", "لثة", "سيلان لعاب"],
+      "age_groups": [
+        {
+          "range": "3-30 months",
+          "red_flags": ["Fever > 38.5°C (not caused by teething alone)", "Diarrhea (often wrongly attributed to teething)"],
+          "severity": "self_care",
+          "home_care": { "en": "Cold teething ring. Gently rub gums with clean finger. Pain relief per doctor's advice.", "ar": "حلقة تسنين باردة. افرك اللثة بلطف بإصبع نظيف. مسكن ألم حسب نصيحة الطبيب." }
+        }
+      ]
+    },
+    {
+      "id": "diaper_rash",
+      "names": { "en": "Diaper Rash", "ar": "طفح الحفاض" },
+      "keywords": ["diaper rash", "nappy rash", "bottom red", "طفح حفاض", "احمرار الحفاض"],
+      "age_groups": [
+        {
+          "range": "0-3 years",
+          "red_flags": ["Blisters or open sores", "Spreading beyond diaper area", "Pus or discharge", "Not improving after 3 days of treatment"],
+          "severity": "self_care",
+          "home_care": { "en": "Frequent diaper changes. Air-dry time. Zinc oxide barrier cream. Avoid wipes with alcohol.", "ar": "تغيير حفاضات متكرر. وقت تهوية. كريم أكسيد الزنك. تجنب المناديل المحتوية على كحول." }
+        }
+      ]
+    },
+    {
+      "id": "head_bump",
+      "names": { "en": "Head Bump / Fall", "ar": "ضربة على الرأس / سقوط" },
+      "keywords": ["fall", "fell", "head bump", "hit head", "سقط", "ضربة رأس", "وقع"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Loss of consciousness", "Vomiting after injury", "Unusual drowsiness", "Unequal pupils", "Clear fluid from nose/ear", "Seizure"],
+          "severity": "moderate",
+          "home_care": { "en": "Apply cold compress. Monitor closely for 24 hours. Wake child every 2-3 hours first night.", "ar": "ضع كمادة باردة. راقب عن كثب لمدة 24 ساعة. أيقظ الطفل كل 2-3 ساعات أول ليلة." }
+        }
+      ]
+    },
+    {
+      "id": "eye_discharge",
+      "names": { "en": "Eye Discharge / Pink Eye", "ar": "إفرازات العين / التهاب الملتحمة" },
+      "keywords": ["eye", "pink eye", "discharge", "sticky eye", "عين", "إفرازات عين", "عين لزجة", "احمرار العين"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Eye swelling with fever", "Vision changes", "Pain with light", "Discharge in newborn < 1 month"],
+          "severity": "moderate",
+          "home_care": { "en": "Clean with warm water and cotton. Wipe from inner to outer corner. Wash hands frequently.", "ar": "نظف بماء دافئ وقطن. امسح من الداخل للخارج. اغسل اليدين باستمرار." }
+        }
+      ]
+    },
+    {
+      "id": "allergic_reaction",
+      "names": { "en": "Allergic Reaction", "ar": "تفاعل تحسسي" },
+      "keywords": ["allergy", "allergic", "hives", "swelling", "itching", "حساسية", "تحسس", "شرى", "تورم", "حكة"],
+      "age_groups": [
+        {
+          "range": "0-12 years",
+          "red_flags": ["Swelling of face/lips/tongue", "Difficulty breathing", "Widespread hives with breathing changes", "Fainting or dizziness"],
+          "severity": "urgent",
+          "home_care": { "en": "For mild hives: cool compress, loose clothing. For ANY breathing difficulty or face swelling: call emergency immediately.", "ar": "للشرى الخفيف: كمادة باردة، ملابس فضفاضة. لأي صعوبة تنفس أو تورم وجه: اتصل بالطوارئ فوراً." }
+        }
+      ]
+    }
+  ]
+}

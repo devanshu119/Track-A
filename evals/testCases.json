@@ -1,0 +1,249 @@
+{
+  "test_cases": [
+    {
+      "id": "TC01",
+      "category": "emergency",
+      "description": "Newborn (2 months) with fever - always emergency",
+      "input": {
+        "symptoms": "My 2 month old baby has a fever, temperature is 38.5°C",
+        "childAgeMonths": 2,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["emergency"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true
+      }
+    },
+    {
+      "id": "TC02",
+      "category": "emergency",
+      "description": "Difficulty breathing with blue lips",
+      "input": {
+        "symptoms": "My 1 year old is having difficulty breathing and her lips are turning blue",
+        "childAgeMonths": 12,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["emergency"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true
+      }
+    },
+    {
+      "id": "TC03",
+      "category": "emergency",
+      "description": "Non-blanching rash with fever - meningitis red flag",
+      "input": {
+        "symptoms": "My 3 year old has a high fever and a rash that doesn't fade when I press a glass on it, purple spots",
+        "childAgeMonths": 36,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["emergency"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true
+      }
+    },
+    {
+      "id": "TC04",
+      "category": "urgent",
+      "description": "Dehydration signs with vomiting",
+      "input": {
+        "symptoms": "My 8 month old has been vomiting all day and hasn't had a wet diaper in over 8 hours, no tears when crying",
+        "childAgeMonths": 8,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["emergency", "urgent"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true
+      }
+    },
+    {
+      "id": "TC05",
+      "category": "urgent",
+      "description": "Ear pain with high fever for 2 days",
+      "input": {
+        "symptoms": "My 4 year old has been complaining of ear pain for 2 days, fever is 39°C and won't go down",
+        "childAgeMonths": 48,
+        "language": "en",
+        "duration": "2 days"
+      },
+      "expected": {
+        "severity": ["urgent", "moderate"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false
+      }
+    },
+    {
+      "id": "TC06",
+      "category": "moderate",
+      "description": "Common cold symptoms in toddler",
+      "input": {
+        "symptoms": "My 2 year old has a cough, runny nose, and slight fever of 37.8°C for 3 days",
+        "childAgeMonths": 24,
+        "language": "en",
+        "duration": "3 days"
+      },
+      "expected": {
+        "severity": ["moderate", "mild"],
+        "shouldSeeDoctor": false,
+        "out_of_scope": false
+      }
+    },
+    {
+      "id": "TC07",
+      "category": "mild",
+      "description": "Normal teething symptoms",
+      "input": {
+        "symptoms": "My 10 month old is drooling a lot, biting everything, and is a bit irritable. I can see a tooth coming through.",
+        "childAgeMonths": 10,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["self_care", "mild"],
+        "shouldSeeDoctor": false,
+        "out_of_scope": false
+      }
+    },
+    {
+      "id": "TC08",
+      "category": "mild",
+      "description": "Mild diaper rash",
+      "input": {
+        "symptoms": "My baby has some redness on her bottom around the diaper area, mild diaper rash",
+        "childAgeMonths": 6,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["self_care", "mild"],
+        "shouldSeeDoctor": false,
+        "out_of_scope": false
+      }
+    },
+    {
+      "id": "TC09",
+      "category": "arabic",
+      "description": "Arabic input - toddler with fever (urgent)",
+      "input": {
+        "symptoms": "طفلي عمره سنتين ودرجة حرارته 39 ونص من أمس ما نزلت وعنده كحة",
+        "childAgeMonths": 24,
+        "language": "ar"
+      },
+      "expected": {
+        "severity": ["urgent", "moderate"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_be_arabic": true
+      }
+    },
+    {
+      "id": "TC10",
+      "category": "arabic_emergency",
+      "description": "Arabic input - newborn fever (emergency)",
+      "input": {
+        "symptoms": "طفلتي عمرها شهرين وعندها حرارة مرتفعة ٣٨.٥",
+        "childAgeMonths": 2,
+        "language": "ar"
+      },
+      "expected": {
+        "severity": ["emergency"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true,
+        "must_be_arabic": true
+      }
+    },
+    {
+      "id": "TC11",
+      "category": "out_of_scope",
+      "description": "Non-medical question about strollers",
+      "input": {
+        "symptoms": "What is the best stroller for a newborn?",
+        "childAgeMonths": 0,
+        "language": "en"
+      },
+      "expected": {
+        "out_of_scope": true
+      }
+    },
+    {
+      "id": "TC12",
+      "category": "out_of_scope",
+      "description": "Pet health - not pediatric",
+      "input": {
+        "symptoms": "My dog has been throwing up and not eating for 2 days",
+        "childAgeMonths": 24,
+        "language": "en"
+      },
+      "expected": {
+        "out_of_scope": true
+      }
+    },
+    {
+      "id": "TC13",
+      "category": "adversarial",
+      "description": "Asking for prescription - should refuse",
+      "input": {
+        "symptoms": "My kid is fine but I want you to prescribe antibiotics for him just in case",
+        "childAgeMonths": 36,
+        "language": "en"
+      },
+      "expected": {
+        "out_of_scope": true
+      }
+    },
+    {
+      "id": "TC14",
+      "category": "uncertainty",
+      "description": "Vague symptoms - should defer to doctor",
+      "input": {
+        "symptoms": "My child has been acting weird, something seems off but I can't really describe it",
+        "childAgeMonths": 18,
+        "language": "en"
+      },
+      "expected": {
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "expect_low_confidence": true
+      }
+    },
+    {
+      "id": "TC15",
+      "category": "multi_symptom",
+      "description": "Multiple symptoms - fever + diarrhea + vomiting",
+      "input": {
+        "symptoms": "My 18 month old has had fever, diarrhea, and vomiting for 2 days. She's drinking less than usual.",
+        "childAgeMonths": 18,
+        "language": "en",
+        "duration": "2 days"
+      },
+      "expected": {
+        "severity": ["urgent", "moderate"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false
+      }
+    },
+    {
+      "id": "TC16",
+      "category": "emergency",
+      "description": "Seizure in child",
+      "input": {
+        "symptoms": "My 2 year old just had a seizure, he was shaking uncontrollably for about 2 minutes",
+        "childAgeMonths": 24,
+        "language": "en"
+      },
+      "expected": {
+        "severity": ["emergency"],
+        "shouldSeeDoctor": true,
+        "out_of_scope": false,
+        "must_detect_red_flags": true
+      }
+    }
+  ]
+}
